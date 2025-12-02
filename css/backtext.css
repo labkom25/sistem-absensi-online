@@ -1,0 +1,7 @@
+.maintxt {
+    position: relative;
+}
+.maintxt > img, .overlay-text {
+    position: absolute;
+}
+.overlay-text {padding: 150px 50px;}
